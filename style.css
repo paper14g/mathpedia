@@ -31,21 +31,12 @@ body {
     margin-left: 10%;
     margin-right: 10%;
 }
-.lv1 {
-    --wide: 40vw;
-    display:flex;
-    justify-content: space-between;
+.lv1{
     background-color: white;
-    width: 40%;
-    height:0;
-    padding-bottom: calc(var(--wide)*0.17);
-    margin-left:5%;
-    font-family:"Trebuchet MS";
-    font-size: calc(var(--wide)*0.14);
-    text-align:left;
-    border-radius:10px;
 }
-.pls {
-    text-align:right;
-    padding-right:5%;
+details>summary {
+    list-style: none;
+}
+summary::marker{
+    content:"+";
 }
