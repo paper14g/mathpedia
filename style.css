@@ -11,7 +11,7 @@ body {
     border-right-style: solid;
     color: blue;
     font-family: "Verdana";
-    font-size: 70px;
+    font-size: 10vw;
     margin-left:10%;
     margin-right:10%;
     text-align: center;
@@ -36,7 +36,9 @@ body {
 }
 details>summary {
     list-style: none;
+    justify-content: space-between;
 }
-summary::marker{
+summary::after{
     content:"+";
+    padding-right:10px;
 }
