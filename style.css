@@ -31,14 +31,30 @@ body {
     margin-left: 10%;
     margin-right: 10%;
 }
-.lv1{
-    background-color: white;
+.grd > div{
+    display:inline-block;
+    vertical-align: top;
 }
-details>summary {
+.lv1, .lv2, .lv3 {
+    display:inline-block;
+    vertical-align: top;
+    background-color: white;
+    margin-left:6.25%;
+    width:25vw;
+    font-size: 4vw;
+    font-family: "Trebuchet MS";
+    border-radius: 1vw;
+    padding:0.5vw;
+}
+details summary {
     list-style: none;
+    display:flex;
     justify-content: space-between;
 }
 summary::after{
     content:"+";
     padding-right:10px;
+}
+details[open] summary::after {
+    content:"-";
 }
