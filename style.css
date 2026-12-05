@@ -31,15 +31,22 @@ body {
     margin-left: 10%;
     margin-right: 10%;
 }
-.grd > div{
-    display:inline-block;
+.grd {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 5vw;
+    margin-left:5vw;
+    margin-right:5vw;
     vertical-align: top;
+    
 }
 .lv1, .lv2, .lv3 {
-    display:inline-block;
+    flex: 1;
     vertical-align: top;
     background-color: white;
-    margin-left:6.25%;
     width:25vw;
     font-size: 4vw;
     font-family: "Trebuchet MS";
