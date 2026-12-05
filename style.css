@@ -46,6 +46,11 @@ body {
     border-radius: 1vw;
     padding:0.5vw;
 }
+.link{
+    font-family: "Times New Roman";
+    text-decoration: none;
+    color:black;
+}
 details summary {
     list-style: none;
     display:flex;
@@ -57,4 +62,7 @@ summary::after{
 }
 details[open] summary::after {
     content:"-";
+}
+details[open] {
+    background-color:lightblue;
 }
